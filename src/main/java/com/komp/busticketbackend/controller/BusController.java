@@ -8,7 +8,8 @@ import com.komp.busticketbackend.service.BusService;
 
 @RestController
 @RequestMapping("/api/buses")
-@CrossOrigin
+//@CrossOrigin
+@CrossOrigin(origins = "http://localhost:5173")
 public class BusController {
 
     @Autowired
